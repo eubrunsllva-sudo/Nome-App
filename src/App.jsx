@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import Saudacao from './components/saudacao'
 
 const nome = "Irineu"
 const logado = true
@@ -19,8 +20,10 @@ function App() {
 
      <h2>Idade: {10+25}</h2>
 
-     {logado ? <p>Você está logado!</p> : <p>Faça login para acessar o conteúdo</p>} 
+     <Saudacao 
+     logado/>
     </>
+    
   )
 }
 
